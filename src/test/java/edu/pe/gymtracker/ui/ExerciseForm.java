@@ -31,5 +31,11 @@ public class ExerciseForm {
                 .located(AppiumBy.xpath("//android.widget.TextView[@text='" + name + "']"));
     }
 
+    public static final Target DELETE_BUTTON = Target.the("boton eliminar")
+            .located(AppiumBy.xpath("//android.widget.TextView[@text='Eliminar']"));
+
+    public static final Target EDIT_BUTTON = Target.the("boton editar")
+            .located(AppiumBy.xpath("//android.widget.TextView[@text='Editar']"));
+
 
 }
